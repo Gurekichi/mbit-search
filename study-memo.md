@@ -1,0 +1,6 @@
+- useState
+  - https://ja.react.dev/reference/react/useState
+- Set
+  - https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Set
+- Array.from
+  - https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Array/from

@@ -1,0 +1,99 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.app h1 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  max-width: 600px;
+  width: 100%;
+}
+
+.grid-button {
+  padding: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: 2px solid #646cff;
+  border-radius: 12px;
+  background: white;
+  color: #646cff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-button:hover {
+  background: #646cff;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(100, 108, 255, 0.3);
+}
+
+.grid-button.clicked {
+  background: #646cff;
+  color: white;
+  border-color: #535bf2;
+  transform: scale(0.95);
+}
+
+.grid-button.clicked:hover {
+  background: #535bf2;
+  transform: scale(0.95) translateY(-2px);
+}
+
+.info {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+  max-width: 600px;
+  width: 100%;
+}
+
+.info p {
+  margin: 0.5rem 0;
+  color: #495057;
+  font-size: 1rem;
+}
+
+.info p:first-child {
+  font-weight: 600;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .button-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .grid-button {
+    padding: 1rem;
+    font-size: 1rem;
+    min-height: 60px;
+  }
+
+  .app h1 {
+    font-size: 2rem;
+  }
+}
